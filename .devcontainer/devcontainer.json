@@ -1,0 +1,17 @@
+{
+    "name": "php_test",
+    "build":{
+        "context": "..",
+        "dockerfile": "Dockerfile"
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "xdebug.php-pack"
+            ]
+        }
+    },
+
+    "postCreateCommand": "bash .devcontainer/scripts/git-setup.sh"
+    
+}
